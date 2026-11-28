@@ -57,7 +57,7 @@ export default function HowItWorks() {
                   </span>
                 </div>
                 <h3 className="font-bold text-conexco-navy mb-2">{title}</h3>
-                <p className="text-sm text-conexco-navy/55 leading-relaxed max-w-[220px]">
+                <p className="text-sm text-conexco-navy/70 leading-relaxed max-w-[220px]">
                   {desc}
                 </p>
               </div>

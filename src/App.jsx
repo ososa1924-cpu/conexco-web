@@ -1,5 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar.jsx";
+import StickyCTA from "./components/StickyCTA.jsx";
 import Hero from "./components/Hero.jsx";
 import TrustBar from "./components/TrustBar.jsx";
 import WhatIsConexco from "./components/WhatIsConexco.jsx";
@@ -37,6 +38,7 @@ function HomePage() {
         <Support />
       </main>
       <Footer />
+      <StickyCTA />
     </>
   );
 }

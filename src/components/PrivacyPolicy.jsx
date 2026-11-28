@@ -17,7 +17,7 @@ export default function PrivacyPolicy() {
           <h1 className="text-3xl sm:text-4xl font-extrabold text-conexco-navy mb-2">
             Política de Privacidad
           </h1>
-          <p className="text-conexco-navy/50 text-sm mb-10">
+          <p className="text-conexco-navy/70 text-sm mb-10">
             Última actualización: 27 de agosto de 2026
           </p>
 

@@ -6,8 +6,7 @@ const LINKS = [
   { label: "Inicio", href: "#inicio" },
   { label: "Funciones", href: "#funciones" },
   { label: "Cómo funciona", href: "#como-funciona" },
-  { label: "Para tiendas", href: "#tienda-cliente" },
-  { label: "Para clientes", href: "#tienda-cliente" },
+  { label: "Tienda y Cliente", href: "#tienda-cliente" },
   { label: "FAQ", href: "#faq" },
 ];
 

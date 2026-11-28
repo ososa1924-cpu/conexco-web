@@ -77,7 +77,7 @@ export default function Features() {
                   <Icon className="w-6 h-6 text-conexco-blue" strokeWidth={1.75} />
                 </div>
                 <h3 className="font-bold text-conexco-navy mb-2">{title}</h3>
-                <p className="text-sm text-conexco-navy/55 leading-relaxed">
+                <p className="text-sm text-conexco-navy/70 leading-relaxed">
                   {desc}
                 </p>
               </div>

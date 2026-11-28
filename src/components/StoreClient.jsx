@@ -63,7 +63,7 @@ export default function StoreClient() {
               <h3 className="text-2xl font-bold text-conexco-navy mb-2">
                 Para dueños de negocio
               </h3>
-              <p className="text-conexco-navy/50 text-sm mb-6">
+              <p className="text-conexco-navy/70 text-sm mb-6">
                 Todo el control de tu bodega o comercio en una sola app.
               </p>
               <List items={STORE_ITEMS} />
@@ -88,7 +88,7 @@ export default function StoreClient() {
               <h3 className="text-2xl font-bold text-conexco-navy mb-2">
                 Para clientes
               </h3>
-              <p className="text-conexco-navy/50 text-sm mb-6">
+              <p className="text-conexco-navy/70 text-sm mb-6">
                 Consulta tu saldo, historial y haz pedidos desde tu celular.
               </p>
               <List items={CLIENT_ITEMS} />

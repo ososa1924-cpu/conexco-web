@@ -13,7 +13,7 @@ const FAQS = [
   },
   {
     q: "¿Cuánto cuesta?",
-    a: "CONEXCO es gratis. Puedes descargarlo y usarlo sin costos. No hay tarjetas de crédito ni suscripciones ocultas.",
+    a: "CONEXCO es gratis para empezar: al instalarlo lo usas sin costo. Después se activa con un código de licencia que te damos nosotros (30 días o 1 año). No hay tarjetas de crédito ni cargos automáticos.",
   },
   {
     q: "¿Puedo controlar mis fiados?",
@@ -33,7 +33,7 @@ const FAQS = [
   },
   {
     q: "¿Cómo empiezo?",
-    a: "Descarga la app, configura tu negocio y empieza a registrar productos. Todo es intuitive y sin complicaciones.",
+    a: "Descarga la app, configura tu negocio y empieza a registrar productos. Todo es intuitivo y sin complicaciones.",
   },
 ];
 

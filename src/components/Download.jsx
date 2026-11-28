@@ -40,7 +40,7 @@ export default function Download() {
               <h3 className="text-xl font-bold text-conexco-navy mb-2">
                 CONEXCO PC Tienda
               </h3>
-              <p className="text-conexco-navy/55 text-sm mb-7">
+              <p className="text-conexco-navy/70 text-sm mb-7">
                 Misma app pero para tu computadora. Windows 10/11.
               </p>
               <a
@@ -63,7 +63,7 @@ export default function Download() {
               <h3 className="text-xl font-bold text-conexco-navy mb-2">
                 CONEXCO Cliente
               </h3>
-              <p className="text-conexco-navy/55 text-sm mb-7">
+              <p className="text-conexco-navy/70 text-sm mb-7">
                 Para clientes de comercios afiliados. Consulta tu saldo y pedidos.
               </p>
               <a

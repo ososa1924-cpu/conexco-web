@@ -6,7 +6,7 @@ const LINKS = [
   { label: "Funciones", href: "#funciones" },
   { label: "Cómo funciona", href: "#como-funciona" },
   { label: "Descargar", href: "#descarga" },
-  { label: "Soporte", href: "#" },
+  { label: "Soporte", href: "#soporte" },
   { label: "FAQ", href: "#faq" },
 ];
 
@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="flex flex-col sm:flex-row sm:items-start justify-between gap-10 pb-10 border-b border-white/10">
           <div>
             <Logo className="h-8" />
-            <p className="text-white/40 text-sm mt-4 max-w-xs">
+            <p className="text-white/60 text-sm mt-4 max-w-xs">
               Conexión y Control para tu negocio. La app que conecta bodegas y comercios con sus clientes.
             </p>
           </div>
@@ -43,8 +43,8 @@ export default function Footer() {
           </nav>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
-          <p className="text-white/35 text-xs">
+        <div className="pt-8 pb-20 lg:pb-0 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+          <p className="text-white/60 text-xs">
             © 2026 CONEXCO. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
@@ -52,13 +52,13 @@ export default function Footer() {
               <Link
                 key={link.to}
                 to={link.to}
-                className="text-white/35 text-xs hover:text-white/60 transition-colors"
+                className="text-white/60 text-xs hover:text-white transition-colors"
               >
                 {link.label}
               </Link>
             ))}
           </div>
-          <p className="text-white/35 text-xs font-medium">
+          <p className="text-white/60 text-xs font-medium">
             Hecho para el barrio. Pensado en grande.
           </p>
         </div>

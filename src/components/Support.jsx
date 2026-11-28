@@ -5,7 +5,7 @@ import config from "../config.js";
 
 export default function Support() {
   return (
-    <section className="relative bg-conexco-navy py-24 sm:py-28 overflow-hidden">
+    <section id="soporte" className="relative bg-conexco-navy py-24 sm:py-28 overflow-hidden">
       <DynamicBackground variant="support" />
       <div className="container-max section-padding relative text-center max-w-2xl mx-auto">
         <Reveal>
@@ -30,10 +30,10 @@ export default function Support() {
               Llamar ahora
             </a>
           </div>
-          <p className="text-white/40 text-sm font-medium mt-7">
+          <p className="text-white/65 text-sm font-medium mt-7">
             {config.supportPhone}
           </p>
-          <p className="text-white/30 text-xs mt-2">
+          <p className="text-white/55 text-xs mt-2">
             Lun - Sáb: 8:00 AM - 6:00 PM
           </p>
         </Reveal>

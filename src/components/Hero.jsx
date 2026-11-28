@@ -187,7 +187,7 @@ export default function Hero() {
             </a>
           </div>
 
-          <p className="text-white/40 text-sm font-medium">
+          <p className="text-white/65 text-sm font-medium">
             Enviamos la app por WhatsApp. Android y Windows.
           </p>
         </motion.div>

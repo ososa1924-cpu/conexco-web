@@ -13,7 +13,7 @@ export default function TrustBar() {
     <section className="bg-conexco-white py-16 sm:py-20">
       <div className="container-max section-padding">
         <Reveal>
-          <p className="text-center text-conexco-navy/50 font-medium text-sm sm:text-base mb-10">
+          <p className="text-center text-conexco-navy/70 font-medium text-sm sm:text-base mb-10">
             Todo lo que necesitas para administrar tu negocio.
           </p>
         </Reveal>

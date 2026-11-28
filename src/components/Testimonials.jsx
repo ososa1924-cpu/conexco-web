@@ -1,5 +1,6 @@
-import { Store, Star } from "lucide-react";
+import { Store, MessageCircle } from "lucide-react";
 import Reveal from "./Reveal.jsx";
+import config from "../config.js";
 
 export default function Testimonials() {
   return (
@@ -10,33 +11,38 @@ export default function Testimonials() {
             Comunidad CONEXCO
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-conexco-navy leading-tight mb-4">
-            Próximamente conocerás las experiencias de nuestros primeros
-            comercios.
+            Estamos en fase de prueba con bodegas del barrio.
           </h2>
-          <p className="text-conexco-navy/60 text-lg">
-            Ya estamos en fase de prueba con bodegas y comercios de barrio en Venezuela.
+          <p className="text-conexco-navy/70 text-lg">
+            Todavía no publicamos testimonios: preferimos que sean reales.
+            Cuando nuestras primeras tiendas lleven tiempo usando CONEXCO, sus
+            experiencias van a estar aquí.
           </p>
         </Reveal>
 
-        <div className="grid sm:grid-cols-3 gap-5 max-w-4xl mx-auto">
-          {[1, 2, 3].map((i) => (
-            <Reveal key={i} delay={i * 0.1}>
-              <div className="card p-7 h-full flex flex-col items-center text-center border-dashed border-2 border-conexco-navy/10 shadow-none">
-                <div className="w-12 h-12 rounded-full bg-conexco-gray flex items-center justify-center mb-4">
-                  <Store className="w-5 h-5 text-conexco-navy/30" />
-                </div>
-                <div className="flex gap-1 mb-3">
-                  {[1, 2, 3, 4, 5].map((s) => (
-                    <Star key={s} className="w-4 h-4 text-amber-400 fill-amber-400" />
-                  ))}
-                </div>
-                <p className="text-sm text-conexco-navy/40 italic">
-                  Espacio reservado para un próximo testimonio.
-                </p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal delay={0.1}>
+          <div className="card p-8 sm:p-10 max-w-2xl mx-auto text-center">
+            <div className="w-14 h-14 rounded-2xl bg-conexco-blue/10 flex items-center justify-center mx-auto mb-5">
+              <Store className="w-7 h-7 text-conexco-blue" strokeWidth={1.75} />
+            </div>
+            <h3 className="text-xl font-bold text-conexco-navy mb-3">
+              ¿Ya usas CONEXCO?
+            </h3>
+            <p className="text-conexco-navy/70 mb-7 max-w-md mx-auto">
+              Si eres de las tiendas en prueba, cuéntanos qué tal te va. Tu
+              reseña puede ser la primera de esta lista.
+            </p>
+            <a
+              href={config.whatsappUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary inline-flex"
+            >
+              <MessageCircle className="w-4 h-4" />
+              Enviar mi reseña
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   );
