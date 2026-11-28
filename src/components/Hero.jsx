@@ -155,28 +155,46 @@ export default function Hero() {
       <DynamicBackground variant="hero" />
 
       <div className="container-max section-padding relative grid lg:grid-cols-2 gap-16 items-center">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-        >
-          <span className="eyebrow bg-white/8 text-white/90 border border-white/15 backdrop-blur-md mb-6">
-            <Sparkles className="w-3.5 h-3.5 text-conexco-green" />
-            La tecnología que conecta tu negocio con tu comunidad
-          </span>
+        <div>
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+            className="mb-6"
+          >
+            <span className="eyebrow bg-white/8 text-white/90 border border-white/15 backdrop-blur-md">
+              <Sparkles className="w-3.5 h-3.5 text-conexco-green" />
+              La tecnología que conecta tu negocio con tu comunidad
+            </span>
+          </motion.div>
 
-          <h1 className="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.08] tracking-tight mb-6">
+          <motion.h1
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.08, ease: [0.22, 1, 0.36, 1] }}
+            className="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white leading-[1.08] tracking-tight mb-6"
+          >
             Tu negocio bajo control.{" "}
             <span className="text-conexco-green">Tus clientes</span> más cerca.
-          </h1>
+          </motion.h1>
 
-          <p className="text-white/70 text-base sm:text-lg leading-relaxed mb-9 max-w-xl">
+          <motion.p
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.16, ease: [0.22, 1, 0.36, 1] }}
+            className="text-white/70 text-base sm:text-lg leading-relaxed mb-9 max-w-xl"
+          >
             Controla ventas, inventario, fiados y caja desde tu celular. Tus
             clientes consultan su saldo y hacen pedidos. Todo conectado, sin
             internet obligatorio.
-          </p>
+          </motion.p>
 
-          <div className="flex flex-col sm:flex-row gap-4 mb-6">
+          <motion.div
+            initial={{ opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.24, ease: [0.22, 1, 0.36, 1] }}
+            className="flex flex-col sm:flex-row gap-4 mb-6"
+          >
             <a href={config.storeDownloadUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
               <MessageCircle className="w-4 h-4" />
               Solicitar CONEXCO Tienda
@@ -185,12 +203,17 @@ export default function Hero() {
               <MessageCircle className="w-4 h-4" />
               Solicitar para PC
             </a>
-          </div>
+          </motion.div>
 
-          <p className="text-white/65 text-sm font-medium">
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 0.34 }}
+            className="text-white/65 text-sm font-medium"
+          >
             Enviamos la app por WhatsApp. Android y Windows.
-          </p>
-        </motion.div>
+          </motion.p>
+        </div>
 
         <div className="relative flex justify-center lg:justify-end items-center min-h-[560px]">
           <motion.div
