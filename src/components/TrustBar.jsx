@@ -5,7 +5,7 @@ const ITEMS = [
   { icon: ShoppingCart, label: "Ventas" },
   { icon: Boxes, label: "Inventario" },
   { icon: Users2, label: "Clientes" },
-  { icon: HandCoins, label: "Fiados" },
+  { icon: HandCoins, label: "Crédito" },
 ];
 
 export default function TrustBar() {
