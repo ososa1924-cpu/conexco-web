@@ -2,12 +2,13 @@ import { motion } from "framer-motion";
 import {
   Sparkles,
   TrendingUp,
-  Wallet,
-  Bell,
-  ShoppingBag,
-  BarChart3,
   Users,
-  PackageCheck,
+  AlertTriangle,
+  PackageX,
+  Truck,
+  ShoppingCart,
+  Tag,
+  ChevronRight,
   MessageCircle,
 } from "lucide-react";
 import config from "../config.js";
@@ -32,56 +33,69 @@ function PhoneFrame({ children, className = "" }) {
 function TiendaScreen() {
   return (
     <div className="h-full flex flex-col px-4 pb-4 pt-3 text-conexco-navy">
-      <div className="flex items-center justify-between mb-4">
-        <div>
-          <p className="text-[11px] text-conexco-navy/50 font-medium">¡Hola, Juan!</p>
-          <p className="text-sm font-bold">Bodega El Progreso</p>
+      <div className="mb-3">
+        <p className="text-sm font-bold">¡Hola, Juan!</p>
+        <p className="text-[11px] text-conexco-navy/50">Bodega El Progreso</p>
+      </div>
+
+      {/* Héroe real del dashboard: VENTAS DE HOY + semana + mes */}
+      <div className="bg-conexco-navy rounded-2xl p-4 mb-3 text-white">
+        <div className="flex items-center gap-1.5 mb-1">
+          <TrendingUp className="w-3.5 h-3.5 text-conexco-green" />
+          <p className="text-[10px] tracking-[0.15em] text-white/70 font-semibold">
+            VENTAS DE HOY
+          </p>
         </div>
-        <div className="w-8 h-8 rounded-full bg-conexco-gray flex items-center justify-center">
-          <Bell className="w-4 h-4 text-conexco-navy/60" />
+        <p className="text-2xl font-bold">$125.80</p>
+        <div className="flex items-center mt-3 pt-3 border-t border-white/10 text-[10px]">
+          <div className="flex-1">
+            <p className="text-white/50 mb-0.5">Semana</p>
+            <p className="font-semibold">$640.00</p>
+          </div>
+          <div className="w-px h-7 bg-white/20" />
+          <div className="flex-1 pl-3">
+            <p className="text-white/50 mb-0.5">Mes</p>
+            <p className="font-semibold">$2.450</p>
+          </div>
         </div>
       </div>
 
-      <div className="bg-gradient-to-br from-conexco-blue to-[#0f6fb8] rounded-2xl p-4 mb-3 text-white">
-        <p className="text-[10px] opacity-80 mb-1">Ventas del día</p>
-        <p className="text-xl font-bold">$125.80</p>
-        <p className="text-[10px] mt-1 flex items-center gap-1 text-emerald-200">
-          <TrendingUp className="w-3 h-3" /> +18% vs ayer
-        </p>
-      </div>
-
+      {/* "Necesita atención" real */}
       <div className="grid grid-cols-2 gap-2.5 mb-2.5">
         <div className="bg-conexco-gray rounded-xl p-3">
-          <PackageCheck className="w-4 h-4 text-conexco-blue mb-1.5" />
-          <p className="text-[10px] text-conexco-navy/50">Productos</p>
-          <p className="text-sm font-bold">256</p>
-        </div>
-        <div className="bg-conexco-gray rounded-xl p-3">
-          <BarChart3 className="w-4 h-4 text-conexco-green mb-1.5" />
-          <p className="text-[10px] text-conexco-navy/50">Ventas</p>
-          <p className="text-sm font-bold">$2.450</p>
-        </div>
-        <div className="bg-conexco-gray rounded-xl p-3">
-          <Wallet className="w-4 h-4 text-amber-500 mb-1.5" />
-          <p className="text-[10px] text-conexco-navy/50">Fiados</p>
+          <Users className="w-4 h-4 text-conexco-blue mb-1.5" />
+          <p className="text-[10px] text-conexco-navy/50">Cuentas por cobrar</p>
           <p className="text-sm font-bold">$1.284</p>
         </div>
         <div className="bg-conexco-gray rounded-xl p-3">
-          <Users className="w-4 h-4 text-conexco-navy/60 mb-1.5" />
-          <p className="text-[10px] text-conexco-navy/50">Clientes</p>
-          <p className="text-sm font-bold">128</p>
+          <AlertTriangle className="w-4 h-4 text-amber-500 mb-1.5" />
+          <p className="text-[10px] text-conexco-navy/50">Stock bajo</p>
+          <p className="text-sm font-bold">7</p>
+        </div>
+        <div className="bg-conexco-gray rounded-xl p-3">
+          <PackageX className="w-4 h-4 text-red-500 mb-1.5" />
+          <p className="text-[10px] text-conexco-navy/50">Agotados</p>
+          <p className="text-sm font-bold">3</p>
+        </div>
+        <div className="bg-conexco-gray rounded-xl p-3">
+          <Truck className="w-4 h-4 text-conexco-navy/60 mb-1.5" />
+          <p className="text-[10px] text-conexco-navy/50">A proveedores</p>
+          <p className="text-sm font-bold">$310</p>
         </div>
       </div>
 
+      {/* Navegación real de la app Tienda */}
       <div className="mt-auto flex items-center justify-around pt-3 border-t border-conexco-gray">
-        {["Inicio", "Ventas", "+", "Fiados", "Más"].map((label, i) => (
+        {["Inicio", "Inventario", "+", "Publicar", "Más"].map((label, i) => (
           <div
             key={label}
             className={
               "text-[9px] font-medium " +
               (i === 2
                 ? "w-8 h-8 rounded-full bg-conexco-green text-white flex items-center justify-center text-base -mt-1"
-                : "text-conexco-navy/40")
+                : i === 0
+                  ? "text-conexco-navy font-semibold"
+                  : "text-conexco-navy/40")
             }
           >
             {i === 2 ? "+" : label}
@@ -95,49 +109,58 @@ function TiendaScreen() {
 function ClienteScreen() {
   return (
     <div className="h-full flex flex-col px-4 pb-4 pt-3 text-conexco-navy">
-      <div className="flex items-center justify-between mb-4">
-        <div>
-          <p className="text-[11px] text-conexco-navy/50 font-medium">¡Hola, María!</p>
-          <p className="text-sm font-bold">Bodega El Progreso</p>
+      <p className="text-sm font-bold mb-3">CONEXCO Cliente</p>
+
+      {/* Home real: tarjeta navy con nombre, tienda y saldo de crédito */}
+      <div className="bg-conexco-navy rounded-2xl p-4 mb-3 text-white">
+        <p className="text-base font-bold leading-tight">María Pérez</p>
+        <p className="text-[11px] text-white/60 mb-2">Bodega El Progreso</p>
+        <p className="text-[10px] text-white/70 mb-0.5">Tu saldo de crédito</p>
+        <p className="text-2xl font-bold text-red-300">$23.50</p>
+        <p className="text-[10px] text-emerald-300 mt-1">Disponible: $76.50</p>
+      </div>
+
+      <div className="border border-conexco-navy/25 rounded-xl py-2.5 flex items-center justify-center gap-2 text-[12px] font-semibold mb-3">
+        <ShoppingCart className="w-3.5 h-3.5" />
+        Pedir por WhatsApp
+      </div>
+
+      <div className="bg-white border border-conexco-gray rounded-xl p-3 mb-3 flex items-start gap-2.5">
+        <Tag className="w-4 h-4 text-conexco-green shrink-0 mt-0.5" />
+        <div className="min-w-0">
+          <p className="text-[12px] font-semibold">Ofertas de las tiendas</p>
+          <p className="text-[10px] text-conexco-navy/50 leading-snug">
+            Promociones de todas las bodegas, con un toque las pides por
+            WhatsApp
+          </p>
         </div>
-        <div className="w-8 h-8 rounded-full bg-conexco-gray flex items-center justify-center">
-          <Bell className="w-4 h-4 text-conexco-navy/60" />
+        <ChevronRight className="w-3.5 h-3.5 text-conexco-navy/40 shrink-0 mt-1 ml-auto" />
+      </div>
+
+      <p className="text-[11px] font-semibold mb-1.5">Historial</p>
+      <div className="space-y-1.5">
+        <div className="flex justify-between text-[11px]">
+          <span className="text-conexco-navy/70">Compra a crédito</span>
+          <span className="font-semibold text-conexco-blue">$4.50</span>
+        </div>
+        <div className="flex justify-between text-[11px]">
+          <span className="text-conexco-navy/70">Abono</span>
+          <span className="font-semibold text-conexco-green">-$10.00</span>
         </div>
       </div>
 
-      <div className="bg-white border-2 border-conexco-blue/20 rounded-2xl p-4 mb-3">
-        <p className="text-[10px] text-conexco-navy/50 mb-1">Saldo disponible</p>
-        <p className="text-xl font-bold text-conexco-blue">$23.50</p>
-      </div>
-
-      <p className="text-[11px] font-semibold mb-2">Mis ofertas</p>
-      <div className="grid grid-cols-2 gap-2.5 mb-3">
-        <div className="bg-conexco-gray rounded-xl p-3">
-          <ShoppingBag className="w-4 h-4 text-conexco-green mb-1.5" />
-          <p className="text-sm font-bold">10%</p>
-          <p className="text-[9px] text-conexco-navy/50">Refrescos</p>
-        </div>
-        <div className="bg-conexco-gray rounded-xl p-3">
-          <ShoppingBag className="w-4 h-4 text-conexco-green mb-1.5" />
-          <p className="text-sm font-bold">2x$1</p>
-          <p className="text-[9px] text-conexco-navy/50">Selección</p>
-        </div>
-      </div>
-
-      <div className="bg-conexco-navy rounded-xl p-3 text-white">
-        <p className="text-[10px] opacity-70 mb-2">Mi crédito</p>
-        <div className="flex justify-between text-[10px] mb-1.5">
-          <span>Límite $100.00</span>
-          <span>Disponible $76.50</span>
-        </div>
-        <div className="h-1.5 rounded-full bg-white/15">
-          <div className="h-1.5 rounded-full bg-conexco-green w-[76%]" />
-        </div>
-      </div>
-
+      {/* Navegación real de la app Cliente */}
       <div className="mt-auto flex items-center justify-around pt-3 border-t border-conexco-gray">
-        {["Inicio", "Ofertas", "Pedidos", "Cuenta"].map((label) => (
-          <div key={label} className="text-[9px] font-medium text-conexco-navy/40">
+        {["Inicio", "Comprar", "Cerca", "Pedidos", "Cuenta"].map((label, i) => (
+          <div
+            key={label}
+            className={
+              "text-[9px] font-medium " +
+              (i === 0
+                ? "text-conexco-navy font-semibold"
+                : "text-conexco-navy/40")
+            }
+          >
             {label}
           </div>
         ))}
